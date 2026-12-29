@@ -33,13 +33,25 @@ html,body{position:fixed;inset:0;width:100%;overscroll-behavior:none;-webkit-tou
 .mob #btns{grid-template-columns:repeat(3,clamp(52px,17vmin,76px))}.mob #btns button{height:clamp(46px,15vmin,68px);border-radius:14px;font-size:clamp(11px,2.8vmin,14px)}
 .mob #msg{bottom:auto;top:50px}
 @media(max-height:520px){.ov{padding:8px 12px}.ov h1{font-size:34px}.ov p{margin:6px auto;font-size:13px;line-height:1.35}.ov button{padding:6px 12px;margin:3px}#hud{font-size:11px}}
+#touch button{margin:0;padding:0;display:grid;place-items:center;border-radius:50%;width:var(--u);height:var(--u);border-width:2px}
+#touch{--u:clamp(50px,15vmin,72px)}
+#touch svg{width:56%;height:56%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+#touch .f{fill:currentColor}
+#atk{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:12px;display:flex;flex-direction:column;align-items:center;gap:12px}
+#touch .fire{width:calc(var(--u)*1.55);height:calc(var(--u)*1.55);background:radial-gradient(circle at 35% 30%,#ff7a59,#8c1230);border-color:#ffd9a0;box-shadow:0 0 18px #ff4d3d99}
+#touch .esp{width:calc(var(--u)*1.15);height:calc(var(--u)*1.15);color:#fff3a0;border-color:#ffe45c;background:linear-gradient(to top,#b07800 var(--p,0%),#241a3ddd var(--p,0%))}
+#touch .esp.ready{color:#fff;animation:pulse .8s infinite alternate}
+@keyframes pulse{from{box-shadow:0 0 6px #ffe45c}to{box-shadow:0 0 28px #ffe45c;transform:scale(1.08)}}
+#mov{position:fixed;right:calc(max(12px,env(safe-area-inset-right)) + var(--u)*1.55 + 18px);bottom:12px;display:flex;gap:10px}
+#touch .m{background:#12315fcc;border-color:#7fb8ff;color:#d8ebff}
+#touch .talk{position:fixed;right:max(16px,env(safe-area-inset-right));top:calc(clamp(90px,20vmin,160px) + 18px);background:#12543acc;border-color:#7dffb8;color:#dcffec}
+#touch button.sel,#touch button:active{filter:brightness(1.6)}
+#touch button.sel{background:#c9ab5c;color:#111}
 </style></head><body>
 <canvas id="c"></canvas><div id="vig"></div>
 <div id="hud"><div id="info"></div><div class="bar"><i id="hp" style="background:#d63a4a"></i></div><div class="bar"><i id="en" style="background:#3a8cff"></i></div><div class="bar"><i id="sp" style="background:#ffd23d"></i></div></div>
 <canvas id="map" width="160" height="160"></canvas><div id="msg"></div>
-<div id="touch"><div id="joy"><div id="knob"></div></div><div id="btns">
-<button data-k="q">Especial</button><button data-k="e">Falar</button><button data-k=" ">Pular</button>
-<button data-k="shift">Correr</button><button data-k="c">Abaixar</button><button data-k="fire">Magia</button></div></div>
+<div id="touch"><div id="joy"><div id="knob"></div></div><div id="atk"><button data-k="fire" class="fire" aria-label="Magia"><svg viewBox="0 0 24 24"><path d="M4 20L15 9"/><path d="M17 2l1.2 3.3L21.5 6.5l-3.3 1.2L17 11l-1.2-3.3L12.5 6.5l3.3-1.2zM7 5v4M5 7h4M19 14v4M17 16h4"/></svg></button><button data-k="q" class="esp" aria-label="Especial" id="bsp"><svg viewBox="0 0 24 24"><path class="f" d="M13 2L4 14h6l-1 8 10-13h-6z"/></svg></button></div><div id="mov"><button data-k="shift" class="m" aria-label="Correr"><svg viewBox="0 0 24 24"><path d="M5 6l6 6-6 6M13 6l6 6-6 6"/></svg></button><button data-k="c" class="m" aria-label="Abaixar"><svg viewBox="0 0 24 24"><path d="M12 3v11M7 10l5 5 5-5M5 20h14"/></svg></button><button data-k=" " class="m" aria-label="Pular"><svg viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg></button></div><button data-k="e" class="talk" aria-label="Falar"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H11l-5 4v-4H4z"/><path d="M8 10h.1M12 10h.1M16 10h.1"/></svg></button></div>
 <button id="full" aria-label="Tela cheia">⛶</button>
 <div id="menu" class="ov on"><h1>Loren<b>zz</b>o</h1><p><i>e os Dez Portais</i></p>
 <p>Aos 14 anos, Lorenzzo, da Casa Zéfiro (raio), traz um Z na testa. O Golem Primordial despertou e rompeu o pacto entre as casas: Ignis (fogo), Umbra (sombras), Silvae (natureza) e Aqualis (água). Atravesse dez portais antes que Aldermoor vire pedra.</p>
@@ -198,7 +210,7 @@ if(w[6]){tone(500,120,.18,'sawtooth',.07);trail(o,P.g.rotation.y,w[5]);for(let i
 foes.forEach(f=>{const dx=f.g.position.x-o.x,dz=f.g.position.z-o.z,l=Math.hypot(dx,dz);if(l<2.6+f.s*.6&&(dx*d.x+dz*d.z)/(l||1)>.2)hurt(f,w[2])})}
 else{tone(420,1500,.22,'sine',.09);tone(900,1900,.15,'triangle',.03,.04);shoot(new T.Vector3(o.x+d.x,1.3+P.y*.5,o.z+d.z),d,{r:P.w==5?.35:.18,c:w[5],sp:24,dmg:w[2],mine:1})}}
 function special(){if(P.spec<100)return say('O especial ainda não está cheio.',1.5);P.spec=0;shake=.6;tone(60,1200,.9,'sawtooth',.15);foes.slice().forEach(f=>{if(f.hp>0){for(let y=0;y<9;y+=.6)burst(new T.Vector3(f.g.position.x,y,f.g.position.z),0xffe45c,2,1);hurt(f,f.isBoss?f.max*.25:f.max)}})}
-function overlay(id,html){state=id;$(id).innerHTML=html;$(id).classList.add('on');for(const k in keys)keys[k]=0;firing=false;fid=jid=null;joy.x=joy.y=0;$('knob').style.transform='';document.querySelectorAll('#btns .sel').forEach(b=>b.classList.remove('sel'))}
+function overlay(id,html){state=id;$(id).innerHTML=html;$(id).classList.add('on');for(const k in keys)keys[k]=0;firing=false;fid=jid=null;joy.x=joy.y=0;$('knob').style.transform='';document.querySelectorAll('#touch button.sel').forEach(b=>b.classList.remove('sel'))}
 function close_(){['menu','shop','end'].forEach(i=>$(i).classList.remove('on'));state='play'}
 window.resume=n=>{close_();load(n)};window.back=close_;
 function shop(){overlay('shop',`<h1>Loja Perdida</h1><p>“Os florins abrem o que a coragem não abre”, sussurra o Mago Negro.<br>Você tem ${P.gold} florins.</p>`+W.map((w,i)=>`<button class="${P.w==i?'sel':''}" onclick="buy(${i})">${w[0]}<br><small>dano ${w[2]}, ${P.own[i]?'sua':w[1]+' florins'}</small></button>`).join('')+'<br><button onclick="buy(-1)">Poção de vida (30 florins)</button><button onclick="back()">Voltar ao jogo</button>')}
@@ -214,7 +226,7 @@ $('c').onpointerdown=e=>{e.preventDefault();if(state!='play')return;fid=e.pointe
 $('c').onpointermove=e=>{if(e.pointerType=='mouse'||e.pointerId===fid)point(e)};
 const stopFire=e=>{if(e.pointerId===fid){fid=null;firing=false}};addEventListener('pointerup',stopFire);addEventListener('pointercancel',stopFire);
 addEventListener('contextmenu',e=>e.preventDefault());
-document.querySelectorAll('#btns button').forEach(b=>{const k=b.dataset.k;const up=()=>{if(k=='fire'||k=='c')keys[k]=0};
+document.querySelectorAll('#touch button').forEach(b=>{const k=b.dataset.k;const up=()=>{if(k=='fire'||k=='c')keys[k]=0};
 b.onpointerdown=e=>{e.preventDefault();mouseAim=false;if(k=='shift'){keys.shift=!keys.shift;b.classList.toggle('sel',!!keys.shift)}else{keys[k]=1;press(k)}};b.onpointerup=b.onpointercancel=b.onpointerleave=up});
 const J=$('joy');let jid=null;
 function jm(e){if(e.pointerId!==jid)return;const r=J.getBoundingClientRect();let x=(e.clientX-r.left-60)/45,y=(e.clientY-r.top-60)/45;const l=Math.max(1,Math.hypot(x,y));joy.x=x/l;joy.y=y/l;$('knob').style.transform=`translate(${joy.x*40}px,${joy.y*40}px)`}
@@ -268,12 +280,12 @@ for(const a of parts){a.t-=dt;a.v.y-=9*dt;a.m.position.addScaledVector(a.v,dt);i
 parts=parts.filter(a=>a.t>0);
 anim(npc,time,0,0,0,0);anim(wiz,time,0,0,0,0);wiz.g.position.y=.5+Math.sin(time*2)*.2;
 near=dist(p,wiz.g.position)<3?'shop':dist(p,npc.g.position)<3?'npc':null;
-if(near&&near!==update.last)say(near=='npc'?'Sábio: '+PH[phase][5]:'Mago Negro: aperte '+(mob?'Falar':'E')+' para ver a loja.',4);update.last=near;
+if(near&&near!==update.last)say(near=='npc'?'Sábio: '+PH[phase][5]:'Mago Negro: aperte '+(mob?'o botão de conversa':'E')+' para ver a loja.',4);update.last=near;
 if(portal){portal.rotation.z+=dt*2;if(R()<.4)burst(portal.position,0x9f88ff,1,2);if(dist(p,portal.position)<1.8){if(phase<9){tone(300,1200,.8);load(phase+1)}else overlay('end','<h1>Aldermoor está livre</h1><p>O Golem Primordial virou poeira e o Z de Lorenzzo brilha sobre as cinco casas.</p><button onclick="location.reload()">Jogar de novo</button>')}}
 P.bar(P.hp/100)}
 function draw(){const g=$('map').getContext('2d');g.clearRect(0,0,160,160);const dot=(q,c,r)=>{g.fillStyle=c;g.beginPath();g.arc(80+q.x*2.6,80+q.z*2.6,r,0,7);g.fill()};
 foes.forEach(f=>f.hp>0&&dot(f.g.position,'#f45',f.isBoss?7:3));dot(wiz.g.position,'#b6f',5);dot(npc.g.position,'#fc3',4);if(portal)dot(portal.position,'#6ff',7);dot(P.g.position,'#fff',5);
-$('hp').style.width=P.hp+'%';$('en').style.width=P.en+'%';$('sp').style.width=P.spec+'%';
+$('hp').style.width=P.hp+'%';$('en').style.width=P.en+'%';$('sp').style.width=P.spec+'%';$('bsp').style.setProperty('--p',P.spec+'%');$('bsp').classList.toggle('ready',P.spec>=100);
 $('info').innerHTML=`Fase ${phase+1}/10: ${PH[phase][0]}<br>${W[P.w][0]}, ${P.gold} florins`}
 let last=0;
 function loop(t){requestAnimationFrame(loop);const dt=Math.min(.05,(t-last)/1000);last=t;if(!P||!P.g)return;
