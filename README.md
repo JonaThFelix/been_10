@@ -1,4 +1,4 @@
-# ⚡ Lorenzzo e os Dez Portais
+# ⚡ Been e os Dez Portais
 
 RPG de ação em 3ª pessoa que roda no navegador, para PC e celular. O jogo inteiro está em um único arquivo: `lorenzzo.html`.
 
@@ -6,15 +6,15 @@ RPG de ação em 3ª pessoa que roda no navegador, para PC e celular. O jogo int
 
 ## 📖 A história
 
-### A noite do Z
-Há quatorze anos, um raio atravessou o telhado de uma cabana em Aldermoor. O bebê que ali dormia sobreviveu, com um **Z** marcado na testa. Chamaram-no **Lorenzzo**.
+### A noite do B
+Há quatorze anos, um raio atravessou o telhado de uma cabana em Aldermoor. O bebê que ali dormia sobreviveu, com um **B** marcado na testa. Chamaram-no **Been**.
 
 ### O pacto quebrado
 Cinco casas guardavam os reinos e mantinham um pacto de paz:
 
 | Casa | Poder |
 |---|---|
-| Zéfiro (a de Lorenzzo) | Raio |
+| Zéfiro (a de Been) | Raio |
 | Ignis | Fogo |
 | Umbra | Sombras |
 | Silvae | Natureza |
@@ -34,12 +34,13 @@ Só quem carrega o raio pode cruzar os dez portais.
 7. Nas **Criptas de Noctis**, o Lich espera na escuridão.
 8. No **Santuário Celestial**, o Serafim Caído já não protege ninguém.
 9. No **Abismo das Bestas**, o Devorador consome o que resta dos reinos.
-10. No **Coração do Golem**, Lorenzzo enfrenta o Golem Primordial.
+10. No **Coração do Golem**, Been enfrenta o Golem Primordial.
 
-Quando o golem vira poeira, o Z de Lorenzzo brilha sobre as cinco casas e Aldermoor está livre.
+Quando o golem vira poeira, o B de Been brilha sobre as cinco casas e Aldermoor está livre.
 
 ### Personagens
-- **Lorenzzo:** bruxo de 14 anos, pele clara, cabelo no estilo Beatles, roupa de bruxo com capa e o Z na testa e no peito.
+- **Been:** bruxo de 14 anos, cabelo loiro e cacheado, roupa preta sem capa e a letra B na testa e no peito.
+- **Lorenzzo:** mago aliado, vendido na Loja Perdida por 90 florins. Luta ao lado de Been por 20 segundos.
 - **Sábio de dourado:** dá uma dica para passar cada fase.
 - **Mago Negro:** ancião alado e oculto, dono da Loja Perdida de cada mapa.
 
@@ -67,7 +68,7 @@ Joga-se apenas com a tela na horizontal. O joystick fica à esquerda e, à direi
 ### Barras e minimapa
 - **Vermelha:** vida. **Azul:** energia, que se recupera sozinha. **Amarela:** especial.
 - O especial enche ao causar dano e derrotar inimigos. Ele elimina os inimigos comuns e tira 25% da vida máxima do chefe.
-- No minimapa, Lorenzzo é branco, inimigos são vermelhos, o sábio é amarelo, o Mago Negro é roxo e o portal é ciano.
+- No minimapa, Been é branco, inimigos são vermelhos, o sábio é amarelo, o Mago Negro é roxo e o portal é ciano.
 
 ### Desviando do chefe
 O chefe alterna dois ataques: **pule** os feitiços baixos e **abaixe-se** nos altos. Ele lança 1 projétil por vez nas fases 1 e 2, 3 nas fases 3 a 6 e 5 da fase 7 em diante.
