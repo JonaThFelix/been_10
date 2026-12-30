@@ -1,153 +1,117 @@
 # ⚡ Been e os Dez Portais
 
-RPG de ação em 3ª pessoa que roda no navegador, para PC e celular. O jogo inteiro está em um único arquivo: `lorenzzo.html`.
+RPG de ação em 3ª pessoa, em mundo aberto, que roda no navegador em PC e celular. O jogo inteiro está em um único arquivo: `index.html`.
+
+> Criado por **Jonathan**, em homenagem ao seu filho **Benjamin**.
 
 ---
 
-## 📖 A história
+## 📖 História
 
-### A noite do B
-Há quatorze anos, um raio atravessou o telhado de uma cabana em Aldermoor. O bebê que ali dormia sobreviveu, com um **B** marcado na testa. Chamaram-no **Been**.
+**A noite do B.** Há quatorze anos, um raio atravessou o telhado de uma cabana em Aldermoor. O bebê que ali dormia sobreviveu, com um **B** marcado na testa. Chamaram-no **Been**.
 
-### O pacto quebrado
-Cinco casas guardavam os reinos e mantinham um pacto de paz:
+**O pacto quebrado.** Cinco casas guardavam os reinos: Zéfiro (raio), Ignis (fogo), Umbra (sombras), Silvae (natureza) e Aqualis (água). Em uma noite de lua, alguém acordou o **Golem Primordial**, e as casas passaram a lutar entre si.
 
-| Casa | Poder |
-|---|---|
-| Zéfiro (a de Been) | Raio |
-| Ignis | Fogo |
-| Umbra | Sombras |
-| Silvae | Natureza |
-| Aqualis | Água |
+**Os dez portais.** Só quem carrega o raio pode cruzá-los. Um velho sábio dá conselhos, e o Mago Negro esconde sua loja em cada reino.
 
-Em uma noite de lua, alguém acordou o **Golem Primordial**. O pacto se rompeu e as casas passaram a lutar entre si. Se o golem não cair, Aldermoor vira pedra.
-
-### A jornada
-Só quem carrega o raio pode cruzar os dez portais.
-
-1. No **Pátio de Aldermoor**, os antigos colegas viram rivais, liderados pelo Prefeito Umbra.
-2. Na **Biblioteca Submersa**, o Arquivista Aqualis guarda os segredos afogados do pacto.
-3. A **Floresta Sombrafria** pertence aos lobisomens do Alfa Prateado.
-4. No **Cemitério de Vel**, o Coveiro Rei levanta os mortos.
-5. No **Reino de Pyrion**, a Rainha Ignis defende seu trono de fogo.
-6. Nas **Torres de Aeris**, o Grifo Ancestral comanda as bestas aladas.
-7. Nas **Criptas de Noctis**, o Lich espera na escuridão.
-8. No **Santuário Celestial**, o Serafim Caído já não protege ninguém.
-9. No **Abismo das Bestas**, o Devorador consome o que resta dos reinos.
-10. No **Coração do Golem**, Been enfrenta o Golem Primordial.
-
-Quando o golem vira poeira, o B de Been brilha sobre as cinco casas e Aldermoor está livre.
+**A libertação.** Com o golem destruído, Been atravessa o portal dourado até a sala do trono. O povo aplaude, há confetes e música, e os créditos sobem como num filme.
 
 ### Personagens
-- **Been:** bruxo de 14 anos, cabelo loiro e cacheado, roupa preta sem capa e a letra B na testa e no peito.
-- **Lorenzzo:** mago aliado, vendido na Loja Perdida por 90 florins. Luta ao lado de Been por 20 segundos.
-- **Sábio de dourado:** dá uma dica para passar cada fase.
-- **Mago Negro:** ancião alado e oculto, dono da Loja Perdida de cada mapa.
+- **Been:** herói de 14 anos, cabelo loiro cacheado, roupa preta sem capa e a letra B na testa e no peito. É da Casa Zéfiro.
+- **Lorenzzo:** mago aliado, de cabelo preto liso e a marca "zz".
+- **Sábio:** dá uma dica para cada fase.
+- **Mago Negro:** ancião alado, dono da Loja Perdida.
 
 ---
 
 ## 🎮 Como jogar
 
-**Objetivo:** derrotar todos os inimigos da fase, vencer o chefe que surge depois e atravessar o portal.
+Em cada fase, derrote **30 inimigos**, que surgem aos poucos de portais místicos. Depois vença o chefe e atravesse o portal.
 
-### Controles no PC
-| Ação | Tecla |
+### PC
+| Ação | Comando |
 |---|---|
 | Mover | W A S D ou setas |
 | Correr | Shift |
 | Pular | Espaço |
 | Abaixar | C |
-| Atacar na direção do mouse | Clique (pode segurar) |
+| Atacar na direção do mouse | Clique |
 | Atacar o inimigo mais próximo | F |
+| Ataque carregado | Segurar o clique ou F |
 | Especial | Q |
-| Falar ou abrir a loja | E |
+| Interagir | Clicar no personagem próximo, ou E |
 
-### Controles no celular
-Joga-se apenas com a tela na horizontal. O joystick fica à esquerda e, à direita, ficam os botões Magia, Pular, Abaixar, Correr (liga e desliga), Especial e Falar. A mira vai no inimigo mais próximo.
+### Celular (tela na horizontal)
+- **Esquerda:** joystick.
+- **Direita:** botões de ataque (varinha e raio) e de movimento (correr, abaixar e pular).
+- **Cenário:** tocar ataca naquela direção, e segurar carrega o golpe.
+- **Personagens:** chegue perto e toque neles.
+- **Tela cheia:** botão ⛶. No iPhone, se não funcionar, use Compartilhar > Adicionar à Tela de Início.
 
-### Barras e minimapa
-- **Vermelha:** vida. **Azul:** energia, que se recupera sozinha. **Amarela:** especial.
-- O especial enche ao causar dano e derrotar inimigos. Ele elimina os inimigos comuns e tira 25% da vida máxima do chefe.
-- No minimapa, Been é branco, inimigos são vermelhos, o sábio é amarelo, o Mago Negro é roxo e o portal é ciano.
-
-### Desviando do chefe
-O chefe alterna dois ataques: **pule** os feitiços baixos e **abaixe-se** nos altos. Ele lança 1 projétil por vez nas fases 1 e 2, 3 nas fases 3 a 6 e 5 da fase 7 em diante.
+### Vida e energia
+- **Vida (vermelha):** volta cheia a cada fase.
+- **Energia (azul):** é gasta nos ataques. Começa a fase pela metade e recarrega 9 pontos por segundo, após 1,2 s sem gastar.
+- **Especial:** com a energia em 100%, a barra fica amarela. O especial gasta tudo, elimina os inimigos comuns e tira 20% da vida máxima do chefe (12% do golem).
+- **Ataque carregado:** causa 3,5 vezes o dano e gasta 28 pontos a mais.
 
 ---
 
 ## 🗺️ Fases
 
-| Fase | Mapa | Inimigos | Chefe |
-|---|---|---|---|
-| 1 | Pátio de Aldermoor | Bruxos | Prefeito Umbra |
-| 2 | Biblioteca Submersa | Bruxos | Arquivista Aqualis |
-| 3 | Floresta Sombrafria | Lobisomens | Alfa Prateado |
-| 4 | Cemitério de Vel | Zumbis | Coveiro Rei |
-| 5 | Reino de Pyrion | Bruxos | Rainha Ignis |
-| 6 | Torres de Aeris | Bestas aladas | Grifo Ancestral |
-| 7 | Criptas de Noctis | Zumbis | Lich de Noctis |
-| 8 | Santuário Celestial | Seres celestiais | Serafim Caído |
-| 9 | Abismo das Bestas | Monstros | Devorador |
-| 10 | Coração do Golem | Monstros | Golem Primordial |
+| Fase | Mapa | Cenário | Inimigos | Chefe |
+|---|---|---|---|---|
+| 1 | Pátio de Aldermoor | Ruínas | Bruxos | Prefeito Umbra |
+| 2 | Biblioteca Submersa | Alagado | Bruxos | Arquivista Aqualis |
+| 3 | Floresta Sombrafria | Floresta | Lobisomens | Alfa Prateado |
+| 4 | Cemitério de Vel | Sombrio, com relâmpagos | Zumbis | Coveiro Rei |
+| 5 | Reino de Pyrion | Deserto | Bruxos | Rainha Ignis |
+| 6 | Torres de Aeris | Deserto, com relâmpagos | Bestas aladas | Grifo Ancestral |
+| 7 | Criptas de Noctis | Sombrio, com relâmpagos | Zumbis | Lich de Noctis |
+| 8 | Santuário Celestial | Ruínas | Celestiais | Serafim Caído |
+| 9 | Abismo das Bestas | Floresta | Monstros | Devorador |
+| 10 | Coração do Golem | Sombrio, com relâmpagos | Monstros | Golem Primordial |
 
-A fase 1 tem 4 inimigos comuns, e cada fase seguinte ganha mais um. A vida e a força dos inimigos também crescem.
+## ⚔️ Combate
+- **Inimigos:** ficam mais fortes a cada fase. Usam golpes, esferas negras com raios, leques de magia (a partir da fase 3), raios no chão (a partir da fase 2) e investidas em alta velocidade.
+- **Chefes:** alternam feitiços baixos (pule) e altos (abaixe-se), em grupos de 3 até a fase 6 e de 5 depois. Cada um tem animação de morte.
+- **Golem:** a cada 6 s, lança feitiços no chão que criam novos inimigos, até ser destruído.
+- **Relâmpagos:** ferem quem estiver muito perto.
 
-**Dificuldades:** Fácil (0,6×), Normal (1×), Difícil (1,5×) e Mago (2,2×). O multiplicador vale para a vida e o dano dos inimigos.
+**Dificuldades:** Fácil (0,6×), Normal (1×), Difícil (1,5×) e Mago (2,2×), aplicadas à vida e ao dano dos inimigos.
 
 ---
 
 ## 🪄 Loja Perdida
 
-A moeda é o **florin**. Cada inimigo derrotado deixa cair florins ou, com 30% de chance, vida (+25).
+A loja tem inventário e desenhos dos itens. A moeda é o **florin**, deixado pelos inimigos, que às vezes deixam uma poção (+25 de vida).
 
-| Item | Tipo | Dano | Preço |
+| Item | Dano | Energia | Preço |
 |---|---|---|---|
-| Varinha Elenwë | Distância | 20 | Inicial |
-| Varinha Ithilmar | Distância | 32 | 60 |
-| Varinha Galadrith | Distância | 46 | 160 |
-| Machado Durinhal | Corpo a corpo | 55 | 120 |
-| Espada Anárion | Corpo a corpo | 62 | 220 |
-| Cajado Místico Aerendil | Distância | 85 | 350 |
-| Poção | Restaura toda a vida | - | 30 |
+| Varinha Elenwë | 20 | 7,5 | Inicial |
+| Varinha Ithilmar | 32 | 9 | 60 |
+| Arco Élfico Elanor | 50 | 7,5 | 160 |
+| Machado Durinhal (corpo a corpo) | 55 | 4,5 | 120 |
+| Espada Anárion (corpo a corpo) | 62 | 4,5 | 220 |
+| Cajado Místico Aerendil | 85 | 18 | 350 |
+| Poção de vida (restaura tudo) | - | - | 30 |
+| Mago Lorenzzo (20 segundos) | 40 por raio | - | 90 |
+
+O Lorenzzo luta sozinho ao lado de Been e não recebe dano. Quando o tempo acaba, é preciso comprá-lo de novo.
 
 ---
 
 ## 🛠️ Especificações técnicas
+- **Base:** HTML, CSS e JavaScript em um arquivo, com Three.js r128 carregado pelo cdnjs.
+- **Personagens:** modelados por código, com articulações e animações.
+- **Visual:** texturas geradas por código, sombras, névoa, partículas, raios e reflexo nas poças (só no PC).
+- **Áudio:** música e efeitos gerados pela Web Audio API.
+- **Desempenho:** no celular há menos inimigos simultâneos (4, contra 6 no PC), sombras menores e menos partículas. A resolução cai se o jogo ficar lento.
 
-- **Base:** HTML, CSS e JavaScript em um único arquivo.
-- **3D:** Three.js r128, carregado pelo CDN cdnjs.
-- **Personagens:** modelados por código, com articulações e animações de andar, correr, pular, abaixar, atacar e cair.
-- **Texturas:** geradas por código (tecido, couro, pelo, pele, rocha e pedra), com mapas de normais e de rugosidade.
-- **Visual:** céu noturno com lua, sombras suaves, reflexo planar nas poças, feixes de luz, poeira, partículas, cristais, rastro nos golpes corpo a corpo e correção de cor.
-- **Áudio:** música e efeitos gerados pela Web Audio API, sem arquivos externos.
-- **Responsividade:** a tela se ajusta ao tamanho da janela, com aviso para virar o celular.
+## 🚀 Publicação
+1. Envie o `index.html` para Netlify, Vercel ou GitHub Pages.
+2. Abra o link no PC e no celular. É preciso internet para carregar o Three.js.
 
----
-
-## 🚀 Como publicar
-
-1. Renomeie `lorenzzo.html` para `index.html`.
-2. Envie para um serviço de hospedagem estática, como Netlify, Vercel ou GitHub Pages.
-3. Abra o link no PC e no celular para testar.
-
-É preciso ter internet para carregar o Three.js. O som começa depois do primeiro clique.
-
----
-
-## 📌 Histórico de desenvolvimento
-
-- **Versão 1:** história, 10 fases, chefes, loja, controles para PC e celular, música e efeitos.
-- **Versão 2:** personagens articulados no lugar dos blocos, novas texturas, telas de história, reflexo nas poças, rastro nos golpes e câmera mais próxima.
-
-## ⚠️ Limitações conhecidas
-
-- O código passou por checagem de sintaxe, mas ainda não foi testado em navegador pelo assistente.
-- O progresso não é salvo: ao recarregar a página, o jogo recomeça.
-- Os personagens não têm o acabamento de um MMORPG comercial.
-- O céu é uma simulação de HDRI, e não há oclusão de ambiente nem desfoque de movimento completos.
-
-## 💡 Próximos passos possíveis
-
-- Modelos 3D animados em `.glb`.
-- Salvamento do progresso.
-- Ajuste de dificuldade e desempenho após os testes.
+## ⚠️ Limitações e testes
+- O progresso não é salvo: recarregar a página reinicia o jogo.
+- Os personagens não têm o acabamento de um jogo comercial. Para isso, seriam necessários modelos 3D animados (`.glb`).
+- Os testes foram feitos em navegador simulado e em partes do jogo. Falta jogar as dez fases completas e testar em celulares reais.
