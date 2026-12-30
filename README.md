@@ -50,9 +50,9 @@ Em cada fase, derrote **30 inimigos**, que surgem aos poucos de portais místico
 
 ### Vida e energia
 - **Vida (vermelha):** volta cheia a cada fase.
-- **Energia (azul):** é gasta nos ataques. Começa a fase pela metade e recarrega 9 pontos por segundo, após 1,2 s sem gastar.
-- **Especial:** com a energia em 100%, a barra fica amarela. O especial gasta tudo, elimina os inimigos comuns e tira 20% da vida máxima do chefe (12% do golem).
-- **Ataque carregado:** causa 3,5 vezes o dano e gasta 28 pontos a mais.
+- **Especial (azul):** começa vazio e ganha 10% a cada inimigo derrotado. A carga continua de uma fase para outra. Cheia, a barra fica amarela.
+- **Golpe especial:** zera a barra, elimina os inimigos comuns e tira 20% da vida máxima do chefe (12% do golem). As mortes causadas por ele não recarregam a barra.
+- **Ataques:** normais e carregados são ilimitados. O carregado causa 3,5 vezes o dano.
 
 ---
 
@@ -85,16 +85,16 @@ Em cada fase, derrote **30 inimigos**, que surgem aos poucos de portais místico
 
 A loja tem inventário e desenhos dos itens. A moeda é o **florin**, deixado pelos inimigos, que às vezes deixam uma poção (+25 de vida).
 
-| Item | Dano | Energia | Preço |
-|---|---|---|---|
-| Varinha Elenwë | 20 | 7,5 | Inicial |
-| Varinha Ithilmar | 32 | 9 | 60 |
-| Arco Élfico Elanor | 50 | 7,5 | 160 |
-| Machado Durinhal (corpo a corpo) | 55 | 4,5 | 120 |
-| Espada Anárion (corpo a corpo) | 62 | 4,5 | 220 |
-| Cajado Místico Aerendil | 85 | 18 | 350 |
-| Poção de vida (restaura tudo) | - | - | 30 |
-| Mago Lorenzzo (20 segundos) | 40 por raio | - | 90 |
+| Item | Dano | Preço |
+|---|---|---|
+| Varinha Elenwë | 20 | Inicial |
+| Varinha Ithilmar | 32 | 60 |
+| Arco Élfico Elanor | 50 | 160 |
+| Machado Durinhal (corpo a corpo) | 55 | 120 |
+| Espada Anárion (corpo a corpo) | 62 | 220 |
+| Cajado Místico Aerendil | 85 | 350 |
+| Poção de vida (restaura tudo) | - | 30 |
+| Mago Lorenzzo (20 segundos) | 40 por raio | 90 |
 
 O Lorenzzo luta sozinho ao lado de Been e não recebe dano. Quando o tempo acaba, é preciso comprá-lo de novo.
 
